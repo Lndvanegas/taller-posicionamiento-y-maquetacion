@@ -1,0 +1,25 @@
+
+
+.punto {
+    position: 9% 23% 40% 55%;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+}   
+.cuadrado {
+width: 80%;
+height: 150px;
+margin: auto;
+border: 1px solid rgb(114, 116, 250);
+}
+section {
+  height: 80%;
+  width: 30%;
+  background-color: grey;
+    margin-left: 0.5em;
+  float: center;
+}
