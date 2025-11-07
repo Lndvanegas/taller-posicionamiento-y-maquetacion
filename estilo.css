@@ -10,7 +10,6 @@ body {
   height: 100vh;
   margin: 0.5em auto;
   padding: 0.5em;
-  /* border: 1px solid salmon; */
   
 }
 
@@ -22,36 +21,33 @@ header {
 h1 {
   text-align: center;
   color: rgb(18, 18, 18);
+  font-size: 25px;
 }
 
 main {
   height: 78%;
   margin: 1em;
-  /* border: 1px solid red; */
+
 }
 
 section {
   height: 70%;
   width: 100%;
-  background-color: rgb(155, 230, 205);
+  background-color: rgba(211, 190, 54, 0.615);
   margin-left: 0.5em;
   border-radius: 1em;
   float: left;
+  font-size: 25px;
 }
-aside {
-  height: 100%;
-  width: 30%;
-  background-color: burlywood;
-  border-radius: 1em;
-  float: right;
-}
+
 .articulo {
   width: 80%;
   height: 40%;
-  background-color: firebrick;
+  background-color: rgb(47, 211, 143);
   margin: 1em auto;
   border-radius: 1em;
   padding-left: 10px;
   padding-top: 5px;
   color: white;
 }
+
